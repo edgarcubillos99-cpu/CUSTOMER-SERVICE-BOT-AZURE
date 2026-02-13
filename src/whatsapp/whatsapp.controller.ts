@@ -12,7 +12,6 @@ import {
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import type { Response } from 'express';
-import { GraphService } from '../teams/graph.service';
 import { ConversationsService } from '../conversations/conversations.service';
 import { MessagesService } from '../messages/messages.service';
 import { WhatsappService } from './whatsapp.service';
@@ -20,7 +19,6 @@ import { WhatsappService } from './whatsapp.service';
 @Controller('whatsapp/webhook')
 export class WhatsappController {
   constructor(
-    private readonly graphService: GraphService,
     private readonly conversationsService: ConversationsService,
     private readonly messagesService: MessagesService,
     private readonly configService: ConfigService,

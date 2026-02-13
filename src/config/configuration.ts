@@ -13,4 +13,9 @@ export default () => ({
   publicUrl: process.env.PUBLIC_URL || process.env.TEAMS_PUBLIC_URL,
   teamsBotEmail: process.env.TEAMS_BOT_EMAIL,
   teamsBotPassword: process.env.TEAMS_BOT_PASSWORD,
+  microsoftAppId: process.env.MICROSOFT_APP_ID,
+  microsoftAppPassword: process.env.MICROSOFT_APP_PASSWORD,
+  microsoftAppType: process.env.MICROSOFT_APP_TYPE,
+  microsoftAppTenantId: process.env.MICROSOFT_APP_TENANT_ID,
+  teamsServiceUrl: process.env.TEAMS_SERVICE_URL,
 });
